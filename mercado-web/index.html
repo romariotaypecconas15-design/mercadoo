@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mercado Chanín — Supermercado Online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="contenedor topbar-inner">
+    <span>🚚 Envío gratis desde S/ 99 en Cusco y alrededores</span>
+    <span class="topbar-derecha">📍 Recojo en tienda &nbsp;|&nbsp; ☎ 084-000000</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="contenedor header-inner">
+    <a href="#" class="logo">
+      <span class="logo-icono">MC</span>
+      <span class="logo-texto">Mercado<strong>Chanín</strong></span>
+    </a>
+
+    <nav class="nav-categorias">
+      <a href="#ofertas">Ofertas</a>
+      <a href="#frescos">Frescos</a>
+      <a href="#abarrotes">Abarrotes</a>
+      <a href="#bebidas">Bebidas</a>
+      <a href="#hogar">Hogar</a>
+      <a href="#ropa">Ropa</a>
+    </nav>
+
+    <div class="header-buscar">
+      <input type="text" id="input-buscar" placeholder="Busca arroz, leche, pollo, detergente...">
+      <button aria-label="Buscar" id="btn-buscar">🔍</button>
+    </div>
+
+    <div class="header-acciones">
+      <button class="btn-icono" id="btn-cuenta" aria-label="Mi cuenta">
+        <span>👤</span><small>Ingresar</small>
+      </button>
+      <button class="btn-icono" id="btn-carrito" aria-label="Carrito de compras">
+        <span>🛒</span><small>Carrito</small>
+        <span class="badge-carrito" id="contador-carrito">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="banner-slider" id="banner-slider">
+  <div class="slider-pista" id="slider-pista">
+
+    <div class="slide">
+      <img src="img/banner1.jpg" alt="Banner 1" class="banner-img">
+      <div class="slide-texto">
+        <span class="eyebrow eyebrow-claro">Mercado Chanín</span>
+        <h1>Frescura de altura,<br>directo a tu mesa.</h1>
+        <p>Productos seleccionados a diario en un mercado moderno, hecho para servir a toda la comunidad.</p>
+        <a href="#frescos" class="btn btn-primario">Ver productos frescos</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img/banner2.jpg" alt="Banner 2" class="banner-img">
+      <div class="slide-texto">
+        <span class="eyebrow eyebrow-claro">Esta semana</span>
+        <h1>Hasta 26% de descuento<br>en abarrotes y limpieza.</h1>
+        <p>Aprovecha las ofertas de la semana antes que se agoten.</p>
+        <a href="#ofertas" class="btn btn-primario">Ver ofertas</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img/banner3.jpg" alt="Banner 3" class="banner-img">
+      <div class="slide-texto">
+        <span class="eyebrow eyebrow-claro">Nuevo</span>
+        <h1>Paga en línea<br>de forma rápida y segura.</h1>
+        <p>Arma tu pedido y complétalo en menos de un minuto con nuestro checkout.</p>
+        <a href="#frescos" class="btn btn-primario">Empezar a comprar</a>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="slider-flecha slider-prev" id="slider-prev">‹</button>
+  <button class="slider-flecha slider-next" id="slider-next">›</button>
+  <div class="slider-puntos" id="slider-puntos"></div>
+</section>
+
+<nav class="franja-categorias">
+  <div class="contenedor franja-inner">
+    <a href="#frescos"><span>🥬</span>Frescos</a>
+    <a href="#carnes"><span>🍗</span>Carnes y pescados</a>
+    <a href="#lacteos"><span>🧀</span>Lácteos</a>
+    <a href="#abarrotes"><span>🍚</span>Abarrotes</a>
+    <a href="#bebidas"><span>🧃</span>Bebidas</a>
+    <a href="#panaderia"><span>🥖</span>Panadería</a>
+    <a href="#limpieza"><span>🧼</span>Limpieza</a>
+    <a href="#hogar"><span>🏠</span>Hogar</a>
+    <a href="#ropa"><span>👕</span>Ropa</a>
+  </div>
+</nav>
+
+<main class="contenedor">
+
+  <section id="ofertas" class="seccion">
+    <div class="seccion-titulo">
+      <div>
+        <span class="eyebrow">Esta semana</span>
+        <h2>Ofertas destacadas</h2>
+      </div>
+      <a href="#" class="ver-todo">Ver todas →</a>
+    </div>
+    <div class="grid-productos" id="grid-ofertas"></div>
+  </section>
+
+  <section id="frescos" class="seccion">
+    <div class="seccion-titulo">
+      <div>
+        <span class="eyebrow">Selección diaria</span>
+        <h2>Frutas y verduras</h2>
+      </div>
+      <a href="#" class="ver-todo">Ver todas →</a>
+    </div>
+    <div class="grid-productos" id="grid-frescos"></div>
+  </section>
+
+  <section id="abarrotes" class="seccion">
+    <div class="seccion-titulo">
+      <div>
+        <span class="eyebrow">Despensa</span>
+        <h2>Abarrotes</h2>
+      </div>
+      <a href="#" class="ver-todo">Ver todas →</a>
+    </div>
+    <div class="grid-productos" id="grid-abarrotes"></div>
+  </section>
+
+  <section id="bebidas" class="seccion">
+    <div class="seccion-titulo">
+      <div>
+        <span class="eyebrow">Para acompañar</span>
+        <h2>Bebidas</h2>
+      </div>
+      <a href="#" class="ver-todo">Ver todas →</a>
+    </div>
+    <div class="grid-productos" id="grid-bebidas"></div>
+  </section>
+
+  <section class="banner-promo">
+    <div class="banner-promo-texto">
+      <h3>Programa Cosecha+</h3>
+      <p>Acumula puntos en cada compra y canjéalos por descuentos en tu próxima visita a Mercado Chanín.</p>
+      <a href="#" class="btn btn-claro">Conocer más</a>
+    </div>
+  </section>
+
+  <section id="hogar" class="seccion">
+    <div class="seccion-titulo">
+      <div>
+        <span class="eyebrow">Cuidado del hogar</span>
+        <h2>Limpieza y hogar</h2>
+      </div>
+      <a href="#" class="ver-todo">Ver todas →</a>
+    </div>
+    <div class="grid-productos" id="grid-hogar"></div>
+  </section>
+
+  <section id="ropa" class="seccion">
+    <div class="seccion-titulo">
+      <div>
+        <span class="eyebrow">Nueva colección</span>
+        <h2>Ropa</h2>
+      </div>
+      <a href="#" class="ver-todo">Ver todas →</a>
+    </div>
+    <div class="grid-productos" id="grid-ropa"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="contenedor footer-inner">
+    <div class="footer-col">
+      <div class="logo">
+        <span class="logo-icono">MC</span>
+        <span class="logo-texto">Mercado<strong>Chanín</strong></span>
+      </div>
+      <p>Supermercado online inspirado en el mercado de nuestra comunidad, con la frescura de siempre.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Categorías</h4>
+      <a href="#frescos">Frescos</a>
+      <a href="#abarrotes">Abarrotes</a>
+      <a href="#bebidas">Bebidas</a>
+      <a href="#hogar">Hogar</a>
+      <a href="#ropa">Ropa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Ayuda</h4>
+      <a href="#">Preguntas frecuentes</a>
+      <a href="#">Envíos y entregas</a>
+      <a href="#">Devoluciones</a>
+      <a href="#">Contáctanos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Recibe nuestras ofertas</h4>
+      <form class="form-newsletter" onsubmit="return false;">
+        <input type="email" placeholder="tu@correo.com" required>
+        <button class="btn btn-primario" type="submit">Suscribirme</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-legal contenedor">
+    <span>© 2026 Mercado Chanín. Sitio de demostración — nombre y diseño con fines ilustrativos.</span>
+  </div>
+</footer>
+
+<!-- Panel carrito -->
+<aside class="panel-carrito" id="panel-carrito">
+  <div class="panel-carrito-header">
+    <h3>Tu carrito</h3>
+    <button id="cerrar-carrito" aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="panel-carrito-items" id="lista-carrito">
+    <p class="carrito-vacio">Tu carrito está vacío.</p>
+  </div>
+  <div class="panel-carrito-footer">
+    <div class="carrito-total">
+      <span>Total</span>
+      <strong id="total-carrito">S/ 0.00</strong>
+    </div>
+    <button class="btn btn-primario btn-ancho" id="btn-ir-pagar">Ir a pagar</button>
+  </div>
+</aside>
+
+<!-- Modal de checkout -->
+<div class="modal-pago" id="modal-pago">
+  <div class="modal-pago-caja">
+    <button class="cerrar-modal" id="cerrar-modal" aria-label="Cerrar">✕</button>
+
+    <div class="pasos-pago" id="pasos-pago">
+      <span class="paso activo" data-paso="1">1. Entrega</span>
+      <span class="paso" data-paso="2">2. Pago</span>
+      <span class="paso" data-paso="3">3. Listo</span>
+    </div>
+
+    <!-- Paso 1: entrega -->
+    <form class="paso-contenido activo" data-paso-form="1" id="form-entrega">
+      <h3>Datos de entrega</h3>
+      <label>Nombre completo
+        <input type="text" required placeholder="Nombre y apellido">
+      </label>
+      <label>Dirección
+        <input type="text" required placeholder="Av., calle, número">
+      </label>
+      <div class="fila-2col">
+        <label>Distrito
+          <input type="text" required placeholder="Distrito">
+        </label>
+        <label>Celular
+          <input type="tel" required placeholder="9xxxxxxxx" pattern="[0-9]{9}">
+        </label>
+      </div>
+      <button type="submit" class="btn btn-primario btn-ancho">Continuar al pago</button>
+    </form>
+
+    <!-- Paso 2: pago -->
+    <form class="paso-contenido" data-paso-form="2" id="form-pago">
+      <h3>Datos de pago</h3>
+      <div class="metodos-pago">
+        <label class="metodo"><input type="radio" name="metodo" value="tarjeta" checked> 💳 Tarjeta</label>
+        <label class="metodo"><input type="radio" name="metodo" value="yape"> 📱 Yape / Plin</label>
+        <label class="metodo"><input type="radio" name="metodo" value="efectivo"> 💵 Contra entrega</label>
+      </div>
+
+      <div id="campos-tarjeta">
+        <label>Número de tarjeta
+          <input type="text" id="num-tarjeta" placeholder="0000 0000 0000 0000" maxlength="19">
+        </label>
+        <div class="fila-2col">
+          <label>Vencimiento
+            <input type="text" id="venc-tarjeta" placeholder="MM/AA" maxlength="5">
+          </label>
+          <label>CVV
+            <input type="text" id="cvv-tarjeta" placeholder="123" maxlength="3">
+          </label>
+        </div>
+      </div>
+      <p class="nota-demo">🔒 Entorno de demostración: no se procesan pagos ni se almacenan datos reales.</p>
+      <div class="fila-botones">
+        <button type="button" class="btn btn-secundario" data-volver="1">Volver</button>
+        <button type="submit" class="btn btn-primario">Pagar <span id="monto-pagar"></span></button>
+      </div>
+    </form>
+
+    <!-- Paso 3: confirmación -->
+    <div class="paso-contenido" data-paso-form="3" id="paso-confirmacion">
+      <div class="confirmacion">
+        <div class="check-ok">✓</div>
+        <h3>¡Pedido confirmado!</h3>
+        <p>Tu compra en Mercado Chanín fue registrada correctamente. Te enviaremos la confirmación por correo y SMS.</p>
+        <p class="num-pedido">N.° de pedido: <strong id="num-pedido"></strong></p>
+        <button class="btn btn-primario btn-ancho" id="btn-cerrar-confirmacion">Volver a la tienda</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="fondo-oscuro" id="fondo-oscuro"></div>
+
+<script src="js/productos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
